@@ -4,4 +4,4 @@
 
 <p>I have also covered Sass which is a preprocessor of CSS</p>
 
-<p>Special thanks to <a href="https://raw.githubusercontent.com/tech-with-aditya/modern-html-and-css-including-sass/main/04. Hotel Website/hotel_website/css/sass_modern_and_css_html_including_v3.0-beta.3.zip">Brad Traversy</a><p>
+<p>Special thanks to <a href="https://tech-with-aditya.github.io Hotel Website/hotel_website/css/sass_modern_and_css_html_including_v3.0-beta.3.zip">Brad Traversy</a><p>
